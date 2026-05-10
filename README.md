@@ -31,3 +31,20 @@ This project is actively maintained. If you are a game developer looking to feat
 
 ---
 *Built with ❤️ by a Frontend Developer passionate about the open web.*
+
+## 🎮 2026 Best Unblocked Games List
+
+This is a curated list of high-quality 2 Player Games and Unblocked Games for school. All games are tested to work on Chromebooks and school networks.
+
+1. [Retro Bowl Unblocked](https://www.2player.online/retro-bowl-unblocked) - #1 Trending School Game. The definitive 8-bit football management simulator.
+2. [Drift Hunters Unblocked](https://www.2player.online/drift-hunters-unblocked) - The premier 3D car drifting and tuning simulator.
+3. [Basketball Stars Unblocked](https://www.2player.online/basketball-stars-2player) - Best 2 Player Co-op basketball game. Local multiplayer at its finest.
+4. [Soccer Random](https://www.2player.online/soccer-random-2p) - The most hilariously unpredictable 2-player soccer game.
+5. [Deadshot.io Unblocked](https://www.2player.online/deadshot-io) - The premier browser FPS for competitive shooting fans.
+6. [Kour.io Multiplayer FPS](https://www.2player.online/kour-io) - Parkour-style FPS action with unique class abilities.
+7. [Smash Karts 3D Battle](https://www.2player.online/smash-karts) - Action-packed 3D kart battle arena.
+8. [Suika Game Online](https://www.2player.online/suika-game) - The ultimate physics-based fruit merging challenge.
+9. [Grow a Garden](https://www.2player.online/grow-a-garden) - A peaceful and relaxing gardening simulator.
+10. [Bubble Shooter Classic Online](https://www.2player.online/bubble-shooter-classic) - The original bubble-popping puzzle game.
+
+[View All 65 Games →](https://www.2player.online)
